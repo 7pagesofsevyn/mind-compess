@@ -1,0 +1,22 @@
+
+/* Core styling + animations */
+body { font-family: 'Poppins', sans-serif; background: #faf8f4; color:#1a1a1a; }
+
+.card { background:#fff; padding:20px; margin-bottom:20px; border-radius:12px; }
+
+/* Fade animations */
+.fade { opacity:0; transform:translateY(20px); animation:fadeIn 1s forwards; }
+@keyframes fadeIn { to { opacity:1; transform:translateY(0);} }
+
+/* Glow fade */
+.glow { animation:glowFade 1.8s ease-out forwards; }
+@keyframes glowFade {
+  from { box-shadow:0 0 0 rgba(164,210,225,0); }
+  to { box-shadow:0 0 22px rgba(164,210,225,0.35); }
+}
+
+/* Calm mode */
+body.calm-mode { background: rgba(164,210,225,0.2) !important; }
+
+/* Buttons */
+.calm-btn { position:fixed; top:20px; right:20px; padding:10px 20px; }

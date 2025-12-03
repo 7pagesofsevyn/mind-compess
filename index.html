@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sober Starts Here — Sevyn Era</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#81d8d0">
+
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("/service-worker.js");
+    }
+  </script>
+</head>
+
+<body>
+
+<header class="header">
+  <h1>Sober Starts Here</h1>
+  <p>Your offline-first recovery companion.</p>
+</header>
+
+<nav class="nav">
+  <a href="index.html">Home</a>
+  <a href="dashboard.html">Dashboard</a>
+  <a href="check-in.html">Check-In</a>
+  <a href="journal.html">Journal</a>
+  <a href="resources.html">Resources</a>
+  <a href="toolkit.html">Toolkit</a>
+</nav>
+
+<div class="container">
+
+  <div class="card">
+    <h2>Welcome</h2>
+    <p>
+      Your healing begins with intention.  
+      This platform stays with you — online or offline — 
+      and saves your progress directly on your device with complete privacy.
+    </p>
+    <a class="btn" href="check-in.html">Start Your Day</a>
+  </div>
+
+  <div class="card">
+    <h2>Your Why</h2>
+    <p>
+      Sobriety isn’t just avoiding substances —  
+      it’s remembering who you were before the world dimmed your light,  
+      and rebuilding the version of yourself your future depends on.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Install App</h2>
+    <p>
+      Add this app to your home screen for a seamless, app-like experience.  
+      Works offline. Saves your data. Fully private.
+    </p>
+  </div>
+
+</div>
+
+<footer class="footer">
+  Sevyn Era — Healing. Discipline. Destiny.
+</footer>
+
+</body>
+</html>   
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sober Dashboard — Analytics</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <script defer src="assets/js/data.js"></script>
+  <script defer src="assets/js/dashboard.js"></script>
+</head>
+
+<body>
+
+<header class="header">
+  <h1>Dashboard & Analytics</h1>
+  <p>Your progress visualized.</p>
+</header>
+
+<nav class="nav">
+  <a href="index.html">Home</a>
+  <a href="dashboard.html">Dashboard</a>
+  <a href="check-in.html">Check-In</a>
+  <a href="journal.html">Journal</a>
+  <a href="resources.html">Resources</a>
+  <a href="toolkit.html">Toolkit</a>
+</nav>
+
+<div class="container">
+
+  <div class="card">
+    <h2>Sober Streak</h2>
+    <canvas id="soberChart"></canvas>
+  </div>
+
+  <div class="card">
+    <h2>Mood Tracking</h2>
+    <canvas id="moodChart"></canvas>
+  </div>
+
+  <div class="card">
+    <h2>Craving Intensity</h2>
+    <canvas id="cravingChart"></canvas>
+  </div>
+
+</div>
+
+<footer class="footer">Analytics built in the Sevyn Era.</footer>
+
+</body>
+</html>
